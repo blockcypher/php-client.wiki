@@ -1,4 +1,4 @@
-[[/images/homepage.jpg]]
+[[http://blockcypher.github.io/php-client/images/homepage.jpg]]
 
 __Welcome to BlockCypher PHP SDK Wiki__.   
 In this wiki, we will talk about installing, checking out samples, setting up different configurations, and advanced settings in our SDK. This documentation is specific to SDK uses only.
