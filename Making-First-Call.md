@@ -57,7 +57,6 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
 ##### NOTE
 
 * To reduce redundant code and minimize security risks, you could create a file `bootstrap.php` and move step 1 and 2 there, and just `include` bootstrap.php.
-* All the calls made currently are defaulted to sandbox environment. Sandbox Environment replicates the exact behavior you get from our BlockCypher APIs, but here, it allows you to create dummy accounts and test your integration, before running your code on live BlockCypher APIs. For more information visit [[ Developer Portal | https://dev.blockcypher.com ]]
 
 ## Next Step
 
