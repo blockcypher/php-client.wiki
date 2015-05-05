@@ -9,7 +9,7 @@ If you are running PHP 5.4 or greater, PHP provides a [[ built-in support | http
 
 Note: The root directory for composer based download would be `vendor` and for direct download it would be `php-client`. Please update the commands accordingly.
 
-1. Run `php -f php-client/blockcypher/php-client/sample/index.php` from your project root directory if you installed the SDK using directo download or `php -f vendor/blockcypher/php-client/sample/index.php` if you installed it using Composer.
+1. Run `php -f php-client/blockcypher/php-client/sample/index.php` from your project root directory if you installed the SDK using direct download from releases or `php -f vendor/blockcypher/php-client/sample/index.php` if you installed it using Composer.
 
 2. This would host a PHP server at `localhost:5000`. The output should look something like this:
   
@@ -29,7 +29,7 @@ Press Ctrl-C to quit.
 #### Configuration (Optional)
 
 The sample comes pre-configured with a test account but in case you need to try them against your account, you must
-   * Obtain your token from our [website](https://accounts.blockcypher.com/
+   * Obtain your token from our [website](https://accounts.blockcypher.com/)
    * Update the [bootstrap.php](https://github.com/blockcypher/php-client/blob/master/sample/bootstrap.php#L32) file with your new token.
 
 ## Alternative Options
