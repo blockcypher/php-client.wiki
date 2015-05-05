@@ -1,6 +1,6 @@
 Logging allows developers to track activities happening inside the code. You could enable logging for BlockCypher SDK. The instructions to enable logging, or any other configuration is described in [[ Adding Configuration Tutorial | Adding-Configurations]]
 
-Recently, we have introduced `DEBUG` level in Logging. We also deprecated `FINE` level. Also, Logging modes will depend on `mode`, which represents if the call will be made to sandbox or live. Here are the options:
+Logging modes will depend on `mode`, which represents if the call will be made to sandbox or live. Here are the options:
 
 ## WARNING
 > Please note that logging with DEBUG level prints request, response and headers. Please make sure you use INFO, ERROR or WARN level for live environments, and use DEBUG with extreme caution, in sandbox mode.
