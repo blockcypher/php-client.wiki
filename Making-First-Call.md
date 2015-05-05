@@ -2,7 +2,7 @@ Once you have completed the [[Installation]], we could make the first call. To w
 
 ## Instructions
 
-First, Create file `first.php` in our project root location. You could alternatively copy the completed file here : [[ first.php | https://gist.github.com/josecelano/789eab1ab32bee8464a6 ]]
+First, Create file `first.php` in our project root location. You could alternatively copy the completed file here: [[ first.php | https://gist.github.com/josecelano/789eab1ab32bee8464a6 ]]
 
 1. Autoload the SDK Package. This will include all the files and classes to your autoloader. Please note, If your downloaded our SDK using composer, replace `php-client` with `vendor`. This applies for all sample code in our SDK.
 
