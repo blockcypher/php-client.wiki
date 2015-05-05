@@ -25,9 +25,9 @@
 * [[ Contributing to SDK | Contributing ]]
 
 **External Links**
-* [ BlockCypher-PHP-SDK Home Page](http://blockcypher.github.io/php-client/)
+* [ BlockCypher-PHP-SDK Home Page](https://github.com/blockcypher/php-client)
 * [Sample Source Codes](http://blockcypher.github.io/php-client/sample/)
 * [PHP Source Documentation](http://blockcypher.github.io/php-client/)
 * [API Reference](https://dev.blockcypher.com/)
 * [Report issues](https://github.com/blockcypher/php-client/issues)
-* [Demo Website](https://github.com/blockcypher/rest-api-sample-app-php) (Coming soon!)
+* [Demo Website](https://github.com/blockcypher/php-wallet-sample) (Coming soon!)
