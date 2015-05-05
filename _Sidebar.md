@@ -5,7 +5,6 @@
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
 * [[ Going Live ]]
-* [[ Breaking Changes | Breaking-Changes---1.0.0 ]] __(new)__
 
 **Using Our SDK**
 
@@ -18,7 +17,6 @@
 **Configurations**
 
 * [[ Logging ]]
-* [[ Caching ]]
 * [[ Validation ]]
 * [[ Curl Options ]]
 
