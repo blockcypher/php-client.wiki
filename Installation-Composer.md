@@ -18,7 +18,7 @@ cd project
 ./composer.json has been created
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
-- Installing paypal/rest-api-sdk-php (v0.16.1)
+- Installing blockcypher/php-client (v1.0.0)
 Loading from cache
 
 Writing lock file
