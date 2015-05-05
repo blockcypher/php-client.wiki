@@ -58,6 +58,18 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
 
 * To reduce redundant code and minimize security risks, you could create a file `bootstrap.php` and move step 1 and 2 there, and just `include` bootstrap.php.
 
+##### TROUBLESHOOTING
+
+    ```sh
+Fatal error: require(): Failed opening required 'D:\project-composer/php-client/autoload.php' (include_path='.;C:\php\pear') in D:\project\first.php on line 4
+    ```
+Remember if your downloaded our SDK using composer, replace `php-client` with `vendor` in line
+
+    ```php
+require __DIR__  . '/php-client/autoload.php'; // Direct Donwload
+require __DIR__  . '/vendor/autoload.php'; // Using Composer
+    ```
+
 ## Next Step
 
 * [[ Adding Configurations | Adding-Configurations ]]
