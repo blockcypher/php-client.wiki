@@ -11,7 +11,7 @@ First, Create file `first.php` in our project root location. You could alternati
 require __DIR__  . '/php-client/autoload.php';
 ```
 
-2. Provide the Token. Optionally, Replace the given one with [[your app Token | https://accounts.blockcypher.com/dashboard]]
+2. Provide the Token. Optionally, Replace the given one with [[your own Token | https://accounts.blockcypher.com/dashboard]]
     ```php
 // After Step 1
 $token = 'c0afcccdde5081d6429de37d16166ead';
