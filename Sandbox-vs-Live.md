@@ -6,4 +6,4 @@ For example, sandbox mode allows to set the log level to DEBUG and it will log a
 
 In the future sandbox mode could be used to allow working with the API with no efect on the real account (e.g. creating new fake webhooks).
 
-If you want to test the API with no real transactions payments you can use tesnet chain.
+If you want to test the API with no real transactions you can use tesnet chain.
