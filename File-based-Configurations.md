@@ -4,13 +4,14 @@ In BlockCypher SDK, you can also create a .ini configuration file, and use it to
 
 ## Instructions
 
-First, create a file called `third.php` in your project root directory. You could alternatively copy the completed file here : [[ third.php | https://gist.github.com/josecelano/ed71ee7a4c3b156bd99c ]] and [sdk_config.ini](https://gist.github.com/josecelano/69e5b998c6c328b125f1)
+First, create a file called `third.php` in your project root directory. You could alternatively copy the completed file here: [[ third.php | https://gist.github.com/josecelano/ed71ee7a4c3b156bd99c ]] and [sdk_config.ini](https://gist.github.com/josecelano/69e5b998c6c328b125f1)
 
 1. Autoload the SDK Package. This will include all the files and classes to your autoloader. Please note, If your downloaded our SDK using composer, replace `php-client` with `vendor`. This applies for all sample code in our SDK.
 
     ```php
 // 1. Autoload the SDK Package. This will include all the files and classes to your autoloader
-require __DIR__  . '/php-client/autoload.php';
+//require __DIR__  . '/php-client/autoload.php'; // Direct Donwload
+require __DIR__  . '/vendor/autoload.php'; // Using Composer
 ```
 2. Now, instead of creating an instance of $apiContext we did while [creating first call](Making-First-Call), we will define a constant `BC_CONFIG_PATH` pointing to the directory where we will create `sdk_config.ini`. Replace __DIR__ with another location as desired.
 
@@ -29,7 +30,7 @@ $webhook->setUrl("https://requestb.in/slmm49sl?uniqid=" . uniqid());
 $webhook->setEvent('unconfirmed-tx');
 ```
 
-4. Make a Create Call and Print the Card
+4. Make a Create Call and Print the WebHook
     ```php
 // After Step 3
 try {
@@ -56,7 +57,7 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
 }
     ```
 
-Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call.
+Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call. You can also use `ApiContext::setDefault(...)` if you do not want to use the .ini file.
 
 ## Next Step
 
