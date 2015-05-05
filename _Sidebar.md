@@ -5,6 +5,7 @@
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
 * [[ Going Live ]]
+* [[ Sandbox vs Live ]]
 
 **Using Our SDK**
 
