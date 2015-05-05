@@ -22,8 +22,8 @@ $apiContext = new \BlockCypher\Rest\ApiContext(new \BlockCypher\Auth\SimpleToken
     ```php
 // After Step 2
 $webHook = new \BlockCypher\Api\WebHook();
-$webhook->setUrl("https://requestb.in/slmm49sl?uniqid=" . uniqid());
-$webhook->setEvent('unconfirmed-tx');
+$webHook->setUrl("https://requestb.in/slmm49sl?uniqid=" . uniqid());
+$webHook->setEvent('unconfirmed-tx');
 ```
 
 4. Make a Create Call and Print the Card
