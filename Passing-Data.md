@@ -1,6 +1,6 @@
 In BlockCypher SDK, each object representation of JSON in Rest API, is represented as a BlockCypherModel Object. All these classes lives inside [[ \BlockCypher\Api | https://github.com/blockcypher/php-client/tree/master/lib/BlockCypher ]] namespace. To send/receive any data from BlockCypher, you need to create an instance of respective BlockCypherModel, and use functions provided by the object, to make function calls like `create, delete, update, execute, list, etc.`
 
-As we saw in [[ Adding Configurations ]], we created an instance of `CreditCard` and use `set*` methods to insert data into `$webHook` object. The other ways to inject similar data is as follows:
+As we saw in [[ Adding Configurations ]], we created an instance of `WebHook` and use `set*` methods to insert data into `$webHook` object. The other ways to inject similar data is as follows:
 
 ## JSON String
 
@@ -25,7 +25,7 @@ Similarly, array could be passed too as a constructor parameter to BlockCypherMo
 $webHook = new \BlockCypher\Api\WebHook(
     array(
         "url" => "https://requestb.in/slmm49sl?uniqid=554790ee32b4d",
-        "event"=> "unconfirmed-tx"
+        "event" => "unconfirmed-tx"
     )
 );
 // This will print the id
