@@ -59,6 +59,22 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
 
 Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call. You can also use `ApiContext::setDefault(...)` if you do not want to use the .ini file.
 
+##### TROUBLESHOOTING
+
+````sh
+PHP Fatal error:  Uncaught exception 'BlockCypher\Exception\BlockCypherInvalidCr
+edentialException' with message 'Credential not found for  default user. Please
+make sure your configuration/APIContext has credential information'
+````
+
+Make sure your sdk_conif.ini file contains thsese lines:
+````ini
+[Account]
+acct1.AccessToken = c0afcccdde5081d6429de37d16166ead
+````
+
+`AccessToken` is case sensitive.
+
 ## Next Step
 
 * [[Go live and profit| Going Live]]
