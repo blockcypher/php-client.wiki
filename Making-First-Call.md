@@ -26,7 +26,7 @@ $webHook->setUrl("https://requestb.in/slmm49sl?uniqid=" . uniqid());
 $webHook->setEvent('unconfirmed-tx');
 ```
 
-4. Make a Create Call and Print the Card
+4. Make a Create Call and Print the WebHook
     ```php
 // After Step 3
 try {
