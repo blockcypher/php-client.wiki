@@ -30,4 +30,4 @@
 * [PHP Source Documentation](http://blockcypher.github.io/php-client/)
 * [API Reference](https://dev.blockcypher.com/)
 * [Report issues](https://github.com/blockcypher/php-client/issues)
-* [Demo Website](https://github.com/blockcypher/php-wallet-sample) (Coming soon!)
+* [Demo Wallet App](https://github.com/blockcypher/php-wallet-sample) (Coming soon!)
