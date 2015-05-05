@@ -12,12 +12,12 @@ First, create a file called `third.php` in your project root directory. You coul
 // 1. Autoload the SDK Package. This will include all the files and classes to your autoloader
 require __DIR__  . '/php-client/autoload.php';
 ```
-2. Now, instead of creating an instance of $apiContext we did while [creating first call](Making-First-Call), we will define a constant `PP_CONFIG_PATH` pointing to the directory where we will create `sdk_config.ini`. Replace __DIR__ with another location as desired.
+2. Now, instead of creating an instance of $apiContext we did while [creating first call](Making-First-Call), we will define a constant `BC_CONFIG_PATH` pointing to the directory where we will create `sdk_config.ini`. Replace __DIR__ with another location as desired.
 
     ```php
-// 2. Define PP_CONFIG_PATH directory
-if(!defined("PP_CONFIG_PATH")) {
-    define("PP_CONFIG_PATH", __DIR__);
+// 2. Define BC_CONFIG_PATH directory
+if(!defined("BC_CONFIG_PATH")) {
+    define("BC_CONFIG_PATH", __DIR__);
 }
     ```
 
