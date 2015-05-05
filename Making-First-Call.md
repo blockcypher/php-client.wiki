@@ -38,11 +38,10 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
         //REALLY HELPFUL FOR DEBUGGING
         echo $ex->getData();
 }
-
     ```
 
 5. Run `php -f first.php` from command line. This will successfully create a webhook. The output would look similar to this:
-    ```sh
+````sh
 > php -f first.php
 {
     "url": "https://requestb.in/slmm49sl?uniqid=554790ee32b4d",
@@ -52,7 +51,7 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
     "callback_errors": 0,
     "filter": "event=unconfirmed-tx"
 }
-    ```
+````
 
 ##### NOTE
 
@@ -60,15 +59,15 @@ catch (\BlockCypher\Exception\BlockCypherConnectionException $ex) {
 
 ##### TROUBLESHOOTING
 
-    ```sh
+````sh
 Fatal error: require(): Failed opening required 'D:\project-composer/php-client/autoload.php' (include_path='.;C:\php\pear') in D:\project\first.php on line 4
-    ```
-Remember if your downloaded our SDK using composer, replace `php-client` with `vendor` in line
+````
 
-    ```php
-require __DIR__  . '/php-client/autoload.php'; // Direct Donwload
+Remember if your downloaded our SDK using composer, replace `php-client` with `vendor` in this line:
+````php
+//require __DIR__  . '/php-client/autoload.php'; // Direct Donwload
 require __DIR__  . '/vendor/autoload.php'; // Using Composer
-    ```
+````
 
 ## Next Step
 
