@@ -67,7 +67,7 @@ edentialException' with message 'Credential not found for  default user. Please
 make sure your configuration/APIContext has credential information'
 ````
 
-Make sure your sdk_conif.ini file contains thsese lines:
+Make sure your sdk_conif.ini file contains these lines:
 ````ini
 [Account]
 acct1.AccessToken = c0afcccdde5081d6429de37d16166ead
