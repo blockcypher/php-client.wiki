@@ -6,10 +6,12 @@ There are two ways to install PHP SDK, One using composer as your dependency man
 
 ## Prerequisites
 
-- PHP 5.3 or above
-- [curl](http://php.net/manual/en/book.curl.php), [json](http://php.net/manual/en/book.json.php) & [openssl](http://php.net/manual/en/book.openssl.php) extensions must be enabled
-
-
+- PHP 5.4+
+- [ext-curl](http://php.net/manual/en/book.curl.php)
+- [ext-json](http://php.net/manual/en/book.json.php)
+- [ext-gmp](http://php.net/manual/en/book.gmp.php)
+- [ext-openssl](http://php.net/manual/en/book.openssl.php)
+- [ext-mcrypt](http://php.net/manual/en/book.mcrypt.php)
 
 ## Next Step
 
