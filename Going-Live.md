@@ -1,7 +1,7 @@
 BlockCypher APIs can be used up to these rate limits:
 
-* Classic requests, up to 5 requests/sec and 600 requests/hr
-* WebHooks and WebSockets, up to 600 requests/hr
+* Classic requests, up to 3 requests/sec and 200 requests/hr
+* WebHooks and WebSockets, up to 200 requests/hr
 
 If you exceed a limit, an HTTP status code 429 will be returned. Please [register](https://accounts.blockcypher.com/) for a user token if your usage can exceed those limits. Our future pricing plan will be tiered based on usage and volume. We will have a free tier and an extended free plan for our early users. To request higher limits or SLAs, please [contact us](http://www.blockcypher.com/#contact)
 
