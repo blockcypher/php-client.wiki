@@ -26,8 +26,8 @@ if(!defined("BC_CONFIG_PATH")) {
     ```php
 // After Step 2
 $webHook = new \BlockCypher\Api\WebHook();
-$webhook->setUrl("https://requestb.in/slmm49sl?uniqid=" . uniqid());
-$webhook->setEvent('unconfirmed-tx');
+$webHook->setUrl("https://requestb.in/slmm49sl?uniqid=" . uniqid());
+$webHook->setEvent('unconfirmed-tx');
 ```
 
 4. Make a Create Call and Print the WebHook
