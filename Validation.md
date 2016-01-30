@@ -8,7 +8,7 @@ Validation is used to determine if Model Object contains all the appropriate acc
     * __Options__ : log, strict, disable
     * `log`     : logs the error message to logger only (default)
     * `strict`  : throws a php notice message. Please note that this could cause warning generating in future, as API introduces new fields
-    * `disable` : disable the validation
+    * `disabled` : disable the validation
 
 If set to `log`, the warning message would be logged into your [[ log.logFileName | Logging#configurations ]], for e.g.:
 ```
