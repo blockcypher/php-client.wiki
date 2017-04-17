@@ -20,7 +20,7 @@ $apiContext->setConfig(
 
 2. Save and run `php -f second.php`. This will execute the same code as we saw earlier, with similar output. So, what changed ? Go to your project directory, and you will notice a new file `BlockCypher.log` has been created. It should look something like this:
 
-    ```log
+```log
 [05-05-2015 04:58:31] BlockCypher\Core\BlockCypherHttpConnection: INFO	: Response Status 	: 201
 [05-05-2015 04:58:31] BlockCypher\Core\BlockCypherHttpConnection: DEBUG	: Response Headers	: HTTP/1.1 201 Created, Server: nginx/1.6.2, Date: Tue, 05 May 2015 15:58:33 GMT, Content-Type: application/json, Content-Length: 248, Connection: keep-alive, Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Access-Control-Allow-Origin: *, X-Ratelimit-Remaining: 59949, , 
 [05-05-2015 04:58:31] BlockCypher\Core\BlockCypherHttpConnection: DEBUG	: Response Data 	: {
@@ -31,7 +31,7 @@ $apiContext->setConfig(
   "event": "unconfirmed-tx",
   "filter": "event=unconfirmed-tx"
 }
-    ```
+```
 
 Basically, what we did was told SDK to `enable` Logging, and write logs with `FINE` to `BlockCypher.log`. You can change those settings, and achieve desired result. 
 
