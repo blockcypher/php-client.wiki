@@ -6,7 +6,7 @@ First, make a copy of `first.php` and name it `second.php`. You could alternativ
 
 1. Open `second.php` and locate the code that creates a new instance of $apiContext. ApiContext object is a context object that holds/relates to configurations that you want to pass to each request to BlockCypher SDK. Add the following code immediately after that.
 
-    ```php
+```php
 // Step 2.1 : Between Step 2 and Step 3
 $apiContext->setConfig(
       array(
@@ -16,7 +16,8 @@ $apiContext->setConfig(
         'log.LogLevel' => 'DEBUG'
       )
 );
-    ```
+```
+
 2. Save and run `php -f second.php`. This will execute the same code as we saw earlier, with similar output. So, what changed ? Go to your project directory, and you will notice a new file `BlockCypher.log` has been created. It should look something like this:
 
     ```log
