@@ -9,7 +9,7 @@ Our [BlockCypher-PHP-SDK Page](http://blockcypher.github.io/php-client/) include
 
 - [[ Installing the SDK | Installation ]]
 
-##Quick Links  
+## Quick Links  
 * [[ Going Live ]]
 * [ BlockCypher-PHP-SDK Home Page](http://blockcypher.github.io/php-client/)  
 * [Sample Source Codes](http://blockcypher.github.io/php-client/sample/)
