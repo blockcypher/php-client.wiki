@@ -13,13 +13,13 @@ Note: The root directory for composer based download would be `vendor` and for d
 
 2. This would host a PHP server at `localhost:5000`. The output should look something like this:
   
-```
-<!-- Welcome to BlockCypher REST SDK -- >
-PHP 5.4.24 Development Server started at Tue May 05 13:44:47 2015
-Listening on http://localhost:5000
-Document root is D:\project\php-client\blockcypher\php-client\sample
-Press Ctrl-C to quit.
-```
+    ```
+    <!-- Welcome to BlockCypher REST SDK -- >
+    PHP 5.4.24 Development Server started at Tue May 05 13:44:47 2015
+    Listening on http://localhost:5000
+    Document root is D:\project\php-client\blockcypher\php-client\sample
+    Press Ctrl-C to quit.
+    ```
 
 3. Open [http://localhost:5000/](http://localhost:5000/) in your web browser, and you should be able to see the sample dashboard.
 
@@ -48,7 +48,7 @@ There are two other ways you could run your samples, as shown below:
     * To run samples itself on console, you need to open command prompt, and direct to samples directory.
     * Execute the sample php script by using `php -f` command as shown below:
     ```bat
-php -f chains/GetChain.php
+    php -f chains/GetChain.php
     ```
 
     * The result would be as shown below:
