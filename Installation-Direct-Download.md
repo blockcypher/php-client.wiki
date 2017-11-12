@@ -6,12 +6,12 @@ If you do not want to use composer, you can grab the SDK zip that contains Block
 2. Go to your project directory. If you do not have one, just create a directory and `cd` in.
 
     ```sh
-mkdir project
-cd project
+    mkdir project
+    cd project
     ```
 2. Unzip, and copy directory to your project location
-3. This is how your directory structure would look like
-[[/images/tree-direct-download.jpg]]
+3. This is how your directory structure would look like  
+   [[/images/tree-direct-download.jpg]]
 
 ## Next Step
 
