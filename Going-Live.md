@@ -11,15 +11,15 @@ If you exceed a limit, an HTTP status code 429 will be returned. Please [registe
 [[/images/live-credentials.png]]
 ## 2. Set your configurations
   * If using [sdk_config.ini](https://github.com/blockcypher/php-client/wiki/File-based-Configurations), add `acct1.accessToken = YOUR-TOKEN` in the `[Account]` section (a complete example can be found [here](https://gist.github.com/josecelano/69e5b998c6c328b125f1)):
-````ini
-...
-;Account Configuration
-[Account]
-acct1.accessToken = c0afcccdde5081d6429de37d16166ead
-...
-````
+    ```ini
+    ...
+    ;Account Configuration
+    [Account]
+    acct1.accessToken = c0afcccdde5081d6429de37d16166ead
+    ...
+    ```
   * If using [code based configurations](https://github.com/blockcypher/php-client/wiki/Adding-Configurations), add `mode` as follows:
-```php
+    ```php
     $token = 'YOUR TOKEN'; 
     $credentials = new SimpleTokenCredential($token);
 
@@ -34,6 +34,6 @@ acct1.accessToken = c0afcccdde5081d6429de37d16166ead
     $apiContext = ApiContext::create($credentials, $config);
 
     ApiContext::setDefault($apiContext);
-``` 
+    ``` 
 ## 3. Explore the Blockchain ...
 ... with BlockCypher !
